@@ -1,0 +1,11 @@
+.box{
+    width: 200px;
+    height: 210px;
+    background-color: #5d4caf;
+    color: white;
+    padding: 20px; /*espaço interno */
+    margin: 15px auto; /*espaço externo */ /*margin: top-bottom esquerda-direita;
+    border-radius: 10px; /*bordas arredondadas*/
+    text-align: center;
+    font-size: 18px;
+}
